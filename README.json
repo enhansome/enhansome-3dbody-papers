@@ -40,7 +40,7 @@
             "open_issues": 88,
             "owner": "vchoutas",
             "repo": "smplify-x",
-            "stars": 2193,
+            "stars": 2191,
             "topics": []
           },
           "first_seen": "2026-08-28T04:54:49.610Z"
@@ -130,11 +130,11 @@
             "id": 151619717,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T16:02:30Z",
-            "open_issues": 2025,
+            "last_commit": "2026-11-30T23:25:38Z",
+            "open_issues": 2026,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39595,
+            "stars": 39616,
             "topics": [
               "ai",
               "machine-learning",
@@ -326,7 +326,7 @@
             "open_issues": 8,
             "owner": "Nicholasli1995",
             "repo": "EvoSkeleton",
-            "stars": 343,
+            "stars": 342,
             "topics": [
               "2d-to-3d",
               "3d-computer-vision",
@@ -430,7 +430,7 @@
             "open_issues": 35,
             "owner": "karfly",
             "repo": "learnable-triangulation-pytorch",
-            "stars": 1135,
+            "stars": 1134,
             "topics": []
           },
           "first_seen": "2026-08-28T04:54:49.610Z"
@@ -964,7 +964,7 @@
             "open_issues": 88,
             "owner": "vchoutas",
             "repo": "smplify-x",
-            "stars": 2193,
+            "stars": 2191,
             "topics": []
           },
           "first_seen": "2026-08-28T04:54:49.610Z"
@@ -985,7 +985,7 @@
             "open_issues": 14,
             "owner": "mohomran",
             "repo": "neural_body_fitting",
-            "stars": 272,
+            "stars": 271,
             "topics": []
           },
           "first_seen": "2026-08-28T04:54:49.610Z"
@@ -1184,7 +1184,7 @@
             "open_issues": 51,
             "owner": "nkolot",
             "repo": "SPIN",
-            "stars": 892,
+            "stars": 891,
             "topics": []
           },
           "first_seen": "2026-08-28T04:54:49.610Z"
@@ -1268,7 +1268,7 @@
             "open_issues": 50,
             "owner": "hongsukchoi",
             "repo": "Pose2Mesh_RELEASE",
-            "stars": 727,
+            "stars": 728,
             "topics": [
               "2d-human-pose",
               "3d-human-mesh",
@@ -1320,7 +1320,7 @@
             "open_issues": 4,
             "owner": "HongwenZhang",
             "repo": "DaNet-DensePose2SMPL",
-            "stars": 234,
+            "stars": 233,
             "topics": [
               "3d-human-reconstruction",
               "3d-human-shape-and-pose-estimation",
@@ -1347,7 +1347,7 @@
             "open_issues": 15,
             "owner": "facebookresearch",
             "repo": "eft",
-            "stars": 404,
+            "stars": 403,
             "topics": []
           },
           "first_seen": "2026-08-28T04:54:49.610Z"
@@ -1368,7 +1368,7 @@
             "open_issues": 150,
             "owner": "jeffffffli",
             "repo": "HybrIK",
-            "stars": 1638,
+            "stars": 1637,
             "topics": [
               "3d-pose-estimation",
               "cvpr",
@@ -1397,7 +1397,7 @@
             "open_issues": 16,
             "owner": "HongwenZhang",
             "repo": "PyMAF",
-            "stars": 655,
+            "stars": 654,
             "topics": [
               "3d-human-pose",
               "3d-human-shape-and-pose-estimation",
@@ -1645,7 +1645,7 @@
             "open_issues": 38,
             "owner": "NVlabs",
             "repo": "GLAMR",
-            "stars": 394,
+            "stars": 393,
             "topics": [
               "3d-reconstruction",
               "cvpr2022",
@@ -1760,7 +1760,7 @@
             "open_issues": 126,
             "owner": "mkocabas",
             "repo": "VIBE",
-            "stars": 3221,
+            "stars": 3223,
             "topics": [
               "3d-human-pose",
               "3d-pose-estimation",
@@ -1995,7 +1995,7 @@
             "open_issues": 20,
             "owner": "nkolot",
             "repo": "ProHMR",
-            "stars": 287,
+            "stars": 286,
             "topics": []
           },
           "first_seen": "2026-08-28T04:54:49.610Z"
@@ -2061,7 +2061,7 @@
             "open_issues": 88,
             "owner": "vchoutas",
             "repo": "smplify-x",
-            "stars": 2193,
+            "stars": 2191,
             "topics": []
           },
           "first_seen": "2026-08-28T04:54:49.610Z"
@@ -2082,7 +2082,7 @@
             "open_issues": 30,
             "owner": "facebookresearch",
             "repo": "frankmocap",
-            "stars": 2292,
+            "stars": 2291,
             "topics": []
           },
           "first_seen": "2026-08-28T04:54:49.610Z"
@@ -2103,7 +2103,7 @@
             "open_issues": 48,
             "owner": "vchoutas",
             "repo": "expose",
-            "stars": 677,
+            "stars": 676,
             "topics": [
               "3d-pose-estimation",
               "expressive-body-capture",
@@ -2179,7 +2179,7 @@
             "open_issues": 9,
             "owner": "Xinyu-Yi",
             "repo": "TransPose",
-            "stars": 460,
+            "stars": 459,
             "topics": []
           },
           "first_seen": "2026-08-28T04:54:49.610Z"
@@ -2282,7 +2282,7 @@
             "open_issues": 23,
             "owner": "jby1993",
             "repo": "SelfReconCode",
-            "stars": 415,
+            "stars": 414,
             "topics": []
           },
           "first_seen": "2026-08-28T04:54:49.610Z"
@@ -2720,7 +2720,7 @@
             "open_issues": 17,
             "owner": "bharat-b7",
             "repo": "IPNet",
-            "stars": 235,
+            "stars": 234,
             "topics": []
           },
           "first_seen": "2026-08-28T04:54:49.610Z"
@@ -2804,7 +2804,7 @@
             "open_issues": 52,
             "owner": "YuliangXiu",
             "repo": "ICON",
-            "stars": 1680,
+            "stars": 1678,
             "topics": [
               "3d-reconstruction",
               "animation",
@@ -3066,7 +3066,7 @@
             "open_issues": 9,
             "owner": "ZheC",
             "repo": "GTA-IM-Dataset",
-            "stars": 267,
+            "stars": 268,
             "topics": [
               "3d-human-pose",
               "dataset",
@@ -4215,7 +4215,7 @@
             "open_issues": 2,
             "owner": "nogu-atsu",
             "repo": "NARF",
-            "stars": 152,
+            "stars": 153,
             "topics": []
           },
           "first_seen": "2026-08-28T04:54:49.610Z"
@@ -4302,7 +4302,7 @@
             "open_issues": 55,
             "owner": "apple-aiml-research",
             "repo": "ml-neuman",
-            "stars": 1286,
+            "stars": 1285,
             "topics": []
           },
           "first_seen": "2026-08-28T04:54:49.610Z"
@@ -4371,7 +4371,7 @@
             "open_issues": 34,
             "owner": "nghorbani",
             "repo": "amass",
-            "stars": 1028,
+            "stars": 1029,
             "topics": [
               "action-recognition",
               "human",
@@ -4523,7 +4523,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:15:26.416Z",
+    "last_updated": "2026-12-01T09:36:23.532Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎Awesome list of papers about 3D body",
